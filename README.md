@@ -5,12 +5,14 @@ LaTeX e identificados como las armaduras de Iron Man.
 
 ## Versiones disponibles
 
+Ordenadas del diseño menos complejo al más complejo:
+
 - [Mark I](./pdf/Mark_I_CV_Jaime_Berrios.pdf): AltaCV compacto.
-- [Mark II](./pdf/Mark_II_CV_Jaime_Berrios.pdf): barra lateral moderna.
 - [Mark III](./pdf/Mark_III_CV_Jaime_Berrios.pdf): AltaCV clásico en teal.
+- [Mark II](./pdf/Mark_II_CV_Jaime_Berrios.pdf): barra lateral moderna.
+- [Mark VI](./pdf/Mark_VI_CV_Jaime_Berrios.pdf): diseño ReCeiVe.
 - [Mark IV](./pdf/Mark_IV_CV_Jaime_Berrios.pdf): diseño púrpura con gráfico.
 - [Mark V](./pdf/Mark_V_CV_Jaime_Berrios.pdf): diseño infográfico.
-- [Mark VI](./pdf/Mark_VI_CV_Jaime_Berrios.pdf): diseño ReCeiVe.
 - [Mark VII](./pdf/Mark_VII_CV_Jaime_Berrios.pdf): diseño con portada
   fotográfica original y barra lateral teal.
 
@@ -21,6 +23,8 @@ assets/
   iconos/                 Iconos reutilizables por cualquier CV
   Jaime_Berrios.jpg       Fotografía compartida
   Mark_VI_Fondo.pdf       Fondo exclusivo de Mark VI
+
+informacion_cv.md          Fuente de información para actualizar los CVs con IA
 
 cvs/
   Mark_I_CV_Jaime_Berrios.tex
@@ -40,6 +44,18 @@ plantilla/
 
 Mark V no tiene una clase `.cls`; su diseño está contenido directamente en su
 archivo `.tex`.
+
+## Actualización de contenido
+
+La información base está centralizada en `informacion_cv.md`. Los archivos
+`.tex` siguen siendo independientes para que cada diseño conserve su estilo.
+Cuando agregues un diplomado, certificación, experiencia o cambio de contacto,
+actualiza primero `informacion_cv.md` y luego puedes pedirle a una IA:
+
+```text
+Actualiza todos los archivos .tex dentro de cvs/ usando informacion_cv.md,
+manteniendo el estilo visual de cada versión.
+```
 
 ## Compilación
 

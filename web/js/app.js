@@ -1,10 +1,10 @@
 const cvCollection = [
   ["Mark I", "Sistema Compacto", "Diseño AltaCV compacto, directo y orientado a lectura rápida.", "Mark_I_CV_Jaime_Berrios.pdf"],
-  ["Mark II", "Sidebar Moderno", "Composición profesional con barra lateral y jerarquía visual clara.", "Mark_II_CV_Jaime_Berrios.pdf"],
   ["Mark III", "Teal Clásico", "Versión AltaCV clásica con acentos teal y distribución equilibrada.", "Mark_III_CV_Jaime_Berrios.pdf"],
+  ["Mark II", "Sidebar Moderno", "Composición profesional con barra lateral y jerarquía visual clara.", "Mark_II_CV_Jaime_Berrios.pdf"],
+  ["Mark VI", "ReCeiVe", "Plantilla limpia con fondo personalizado y enfoque corporativo.", "Mark_VI_CV_Jaime_Berrios.pdf"],
   ["Mark IV", "Purple Analytics", "Diseño púrpura con elementos gráficos y presentación técnica.", "Mark_IV_CV_Jaime_Berrios.pdf"],
   ["Mark V", "Infográfico", "Formato visual con iconografía reutilizable y bloques informativos.", "Mark_V_CV_Jaime_Berrios.pdf"],
-  ["Mark VI", "ReCeiVe", "Plantilla limpia con fondo personalizado y enfoque corporativo.", "Mark_VI_CV_Jaime_Berrios.pdf"],
   ["Mark VII", "Portada Fotográfica", "Diseño editorial con portada original, barra lateral teal y código QR.", "Mark_VII_CV_Jaime_Berrios.pdf"]
 ].map(([mark, title, description, file]) => ({ mark, title, description, file }));
 
