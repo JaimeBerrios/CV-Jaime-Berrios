@@ -1,0 +1,150 @@
+\documentclass[10pt,a4paper]{Mark_III_Plantilla}
+
+\geometry{
+  left=1cm,
+  right=8.6cm,
+  marginparwidth=6.5cm,
+  marginparsep=1.1cm,
+  top=0.8cm,
+  bottom=0.8cm
+}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[default]{lato}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{DigitalIndigo}{HTML}{1E3A8A}
+\definecolor{DigitalCoral}{HTML}{F97316}
+\definecolor{DigitalText}{HTML}{333333}
+
+\colorlet{heading}{DigitalIndigo}
+\colorlet{accent}{DigitalCoral}
+\colorlet{emphasis}{DigitalText}
+\colorlet{body}{DigitalText}
+
+\renewcommand{\itemmarker}{{\small\textbullet}}
+\renewcommand{\ratingmarker}{\faCircle}
+
+\long\def\markiiisidebar{%
+\cvsection{Formación}
+
+\cvevent{Técnico en Mercadeo y Ventas}
+{Universidad Gerardo Barrios}{}{}
+
+\cvevent{Bachillerato General}
+{Instituto Nacional de Moncagua}{2015 -- 2016}{}
+
+\cvevent{Educación Básica}
+{Centro Escolar María Luisa Parada}{2006 -- 2014}{}
+
+\cvsection{Formación complementaria}
+
+\cvevent{Congreso ``Transforma UGB''}
+{Universidad Gerardo Barrios}{2023}{}
+
+\cvsection{Habilidades}
+
+\cvtag{Orientación al cliente}
+\cvtag{Comunicación}
+\cvtag{Trabajo en equipo}
+\cvtag{Flexibilidad}
+\cvtag{Adaptación al cambio}
+\cvtag{Organización}
+\cvtag{Gestión del tiempo}
+
+\cvsection{Conocimientos}
+
+\cvskill{Google Tag Manager}{3}
+\cvskill{Google Analytics}{3}
+\cvskill{Meta Business Suite / Ads}{4}
+\cvskill{Pauta para redes sociales}{4}
+\cvskill{Caja y facturación}{4}
+
+\cvsection{Referencias}
+
+\textcolor{emphasis}{\textbf{Rosa Ercilia Hernández}}\par
+\smallskip
+\phone{7942-3919}
+\medskip
+
+\textcolor{emphasis}{\textbf{Jesús Celedonio Chávez}}\par
+\smallskip
+\phone{7700-8738}
+}
+
+\begin{document}
+
+\name{Wendy Roxana Sorto Portillo}
+\tagline{Mercadeo, ventas y atención al cliente}
+\photo{2.7cm}{assets/Wendy_Portillo.jpeg}
+
+\personalinfo{%
+  \email{\href{mailto:roxanasorto357@gmail.com}{roxanasorto357@gmail.com}}
+  \phone{\href{https://wa.me/50375089802}{(503) 7508-9802}}
+  \location{Caserío El Tejar, Moncagua}
+  \homepage{Estado civil: Soltera}
+}
+
+\begin{fullwidth}
+\makecvheader
+
+\cvsection{Perfil profesional}
+
+Técnica en Mercadeo y Ventas con experiencia destacada en servicio
+al cliente y administración de unidades. Trayectoria estable en Grupo Lorena,
+combinando atención directa, manejo de transacciones, liderazgo de equipos y
+alta capacidad de organización y adaptación.
+\end{fullwidth}
+
+\AtBeginEnvironment{itemize}{\small}
+
+\marginpar{\vspace*{\dimexpr1pt-\baselineskip}\raggedright\markiiisidebar}
+
+\cvsection{Experiencia profesional}
+
+\cvevent{Subgerente de Unidad}
+{Grupo Lorena S.A. de C.V.}{2023 -- Presente}{}
+\begin{itemize}
+  \item Apoyo en el liderazgo del equipo operativo y supervisión de estándares
+  de calidad y servicio al cliente.
+  \item Organización de flujos de trabajo, gestión del tiempo y soporte directo
+  para el correcto funcionamiento de la sucursal.
+\end{itemize}
+\divider
+
+\cvevent{Atención al Cliente / Cajera}
+{Grupo Lorena S.A. de C.V.}{2018 -- 2022}{}
+\begin{itemize}
+  \item Operación ágil del área de caja y facturación.
+  \item Soporte de primera línea, resolución de requerimientos y asistencia
+  directa con orientación al cliente.
+\end{itemize}
+\divider
+
+\cvevent{Servicio Social}
+{Panadería Villegas}{1 de julio -- 13 de agosto}{}
+\begin{itemize}
+  \item Apoyo en el área de pauta para redes sociales, colaborando en tareas de
+  promoción digital y en la creación de un plan de marketing digital.
+\end{itemize}
+
+\cvsection{Capacidades destacadas}
+
+\cvachievement{\faUsers}{Servicio al cliente}
+{Trato cordial, escucha activa y atención orientada a resolver necesidades del
+cliente.}
+
+\divider
+
+\cvachievement{\faBullhorn}{Marketing digital}
+{Apoyo en pauta para redes sociales, seguimiento de resultados y uso de
+herramientas como Google Tag Manager, Google Analytics y Meta.}
+
+\divider
+
+\cvachievement{\faTasks}{Organización operativa}
+{Capacidad para ordenar tareas, coordinar actividades y adaptarse a cambios en
+la jornada laboral.}
+
+\end{document}
