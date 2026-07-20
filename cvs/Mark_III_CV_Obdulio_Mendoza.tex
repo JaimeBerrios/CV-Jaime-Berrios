@@ -1,0 +1,181 @@
+\documentclass[10pt,a4paper]{Mark_III_Plantilla}
+
+\geometry{
+  left=1cm,
+  right=8.6cm,
+  marginparwidth=6.5cm,
+  marginparsep=1.1cm,
+  top=0.8cm,
+  bottom=0.8cm
+}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[default]{lato}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{MarkTeal}{HTML}{006D77}
+\definecolor{DarkSlate}{HTML}{263238}
+\definecolor{SoftGrey}{HTML}{546E7A}
+
+\colorlet{heading}{MarkTeal}
+\colorlet{accent}{MarkTeal}
+\colorlet{emphasis}{DarkSlate}
+\colorlet{body}{SoftGrey}
+
+\renewcommand{\itemmarker}{{\small\textbullet}}
+\renewcommand{\ratingmarker}{\faCircle}
+
+\long\def\markiiisidebar{%
+\cvsection{Formación}
+
+\cvevent{Licenciatura en Administración de Empresas}
+{Universidad Dr. Andrés Bello}{2023 -- Presente}{}
+
+\cvevent{Bachiller Técnico Vocacional Administrativo Contable}
+{Centro Escolar de Yucuaiquín}{2019}{}
+
+\cvsection{Conocimientos}
+
+\cvskill{Atención al cliente}{4}
+\cvskill{Caja y procesos operativos}{4}
+\cvskill{Excel, Word y PowerPoint}{3}
+\cvskill{Sistemas financieros}{3}
+\cvskill{Barismo}{3}
+
+\cvsection{Competencias}
+
+\cvtag{Trabajo bajo presión}
+\cvtag{Eficiencia}
+\cvtag{Trabajo en equipo}
+\cvtag{Aprendizaje rápido}
+\cvtag{Adaptación}
+\cvtag{Facilidad de expresión}
+
+\cvsection{Datos adicionales}
+
+\textcolor{emphasis}{\textbf{Fecha de nacimiento}}\par
+\smallskip
+10 de mayo de 2001
+\medskip
+
+\textcolor{emphasis}{\textbf{Dirección}}\par
+\smallskip
+Senda 3, casa \#1, Colonia Ciudad Pacífica, 2a etapa
+\medskip
+
+\textcolor{emphasis}{\textbf{NIT}}\par
+\smallskip
+1418-100501-101-6
+
+\cvsection{Referencias}
+
+\textcolor{emphasis}{\textbf{Fátima Elizabeth Yanes Polio}}\par
+\smallskip
+\phone{7734-2495}
+\medskip
+
+\textcolor{emphasis}{\textbf{Lic. José Tobías Álvarez}}\par
+\smallskip
+\phone{7504-5387}
+\medskip
+
+\textcolor{emphasis}{\textbf{Rita de Jesús Velázquez}}\par
+\smallskip
+\phone{6034-8290}
+}
+
+\begin{document}
+
+\name{Obdulio Alexander Mendoza Pineda}
+\tagline{Caja, atención al cliente y administración}
+\photo{2.7cm}{assets/Obdulio_Mendoza.jpeg}
+
+\personalinfo{%
+  \email{\href{mailto:obduliomendoza1003@gmail.com}{obduliomendoza1003@gmail.com}}
+  \phone{\href{https://wa.me/50375657436}{(503) 7565-7436}}
+  \location{San Miguel, El Salvador}
+  \homepage{Estado civil: Soltero}
+  \homepage{DUI: 06219473-4}
+}
+
+\begin{fullwidth}
+\makecvheader
+
+\cvsection{Perfil profesional}
+
+Estudiante de Licenciatura en Administración de Empresas con experiencia en
+Grupo Lorena en áreas de caja, pastelería, domicilio y barismo. Perfil
+orientado al servicio al cliente, eficiencia operativa, trabajo en equipo y
+aprendizaje continuo.
+\end{fullwidth}
+
+\AtBeginEnvironment{itemize}{\small}
+
+\marginpar{\vspace*{\dimexpr1pt-\baselineskip}\raggedright\markiiisidebar}
+
+\cvsection{Experiencia laboral}
+
+\cvevent{Profesional de Caja y Área de Pasteles}
+{Grupo Lorena / Pastelería Lorena}{2021 -- 2023}{San Miguel, El Salvador}
+\begin{itemize}
+  \item Atención y servicio al cliente en el área de pasteles.
+  \item Manejo de caja de domicilio.
+  \item Apoyo como profesional de caja principal.
+\end{itemize}
+\divider
+
+\cvevent{Profesional de Caja}
+{Grupo Lorena / Tartaleta}{2024 -- 2026}{San Miguel, El Salvador}
+\begin{itemize}
+  \item Manejo de caja y atención al cliente.
+  \item Apoyo en procesos operativos de la unidad.
+  \item Aplicación de conocimientos en el área de barismo.
+\end{itemize}
+
+\cvsection{Capacidades destacadas}
+
+\cvachievement{\faMoney}{Manejo de caja}
+{Experiencia en caja principal, caja de domicilio, facturación y control
+operativo de transacciones.}
+
+\divider
+
+\cvachievement{\faUsers}{Servicio al cliente}
+{Atención cordial, comunicación clara y apoyo directo en la resolución de
+necesidades del cliente.}
+
+\divider
+
+\cvachievement{\faLineChart}{Administración y procesos}
+{Formación administrativa con conocimientos en libros contables, selección de
+productos, etiquetas de precio y sistemas financieros.}
+
+\divider
+
+\cvachievement{\faCheckCircle}{Eficiencia operativa}
+{Capacidad para mantener orden en el trabajo, responder bajo presión y apoyar
+procesos internos con responsabilidad.}
+
+\cvsection{Características personales}
+
+\cvtag{Honestidad}
+\cvtag{Responsabilidad}
+\cvtag{Orden}
+\cvtag{Respeto}
+\cvtag{Colaboración}
+\cvtag{Deseos de superación}
+\cvtag{Tolerancia}
+\cvtag{Perseverancia}
+\cvtag{Prudencia}
+\cvtag{Solidaridad}
+
+\cvsection{Fortalezas operativas}
+
+\begin{itemize}
+  \item Manejo responsable de transacciones y atención directa en caja.
+  \item Apoyo en selección de productos, etiquetas de precio y tareas contables.
+  \item Adaptación a diferentes áreas de servicio dentro de unidades comerciales.
+\end{itemize}
+
+\end{document}
