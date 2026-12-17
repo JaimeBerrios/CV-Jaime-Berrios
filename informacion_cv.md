@@ -110,17 +110,19 @@ activos digitales.
 - Institucion: INJECAR
 - Periodo: 2015 -- 2017
 
-## Certificaciones, cursos y diplomados
+## Proyectos tecnicos y de sistemas
 
-Agrega aqui nuevos cursos, diplomados o certificaciones. Formato sugerido:
+### Sistema de Gestion de Usuarios, Inventario y POS
+- Tecnologias: SQL Server / MySQL, C# (.NET), Arquitectura cliente-servidor
+- Enfoque: Autenticacion segura, perfiles de usuario y roles granulares (cajeros, supervisores, administradores), control de existencias en tiempo real y reporteria operativa.
 
-### Nombre del diplomado o certificacion
+### Administracion y Automatizacion de Servidores y Redes
+- Tecnologias: Linux (Ubuntu/Debian), Windows Server, CLI, SSH, Samba
+- Enfoque: Despliegue de servicios compartidos en red local, politicas de seguridad, cuotas de disco, gestion de usuarios de sistema y scripting para soporte y mantenimiento.
 
-- Institucion:
-- Periodo:
-- Horas:
-- Enlace o credencial:
-- Temas principales:
+### Integracion y Consumo de APIs y Servicios Web
+- Tecnologias: APIs REST, JSON, Web Services, Python / C#
+- Enfoque: Conexion e interoperabilidad entre plataformas, validacion de endpoints y depuracion de comunicaciones para intercambio de datos.
 
 ## Habilidades tecnicas
 

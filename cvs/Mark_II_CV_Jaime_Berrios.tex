@@ -1,152 +1,96 @@
-\documentclass[
-  singlesided,
-  paper=a4,
-  fontsize=9pt
-]{Mark_II_Plantilla}
-
-\setlength\highlightwidth{7.2cm}
-\setlength\headerheight{3.5cm}
-\setlength\marginleft{0.8cm}
-\setlength\marginright{0.8cm}
-\setlength\margintop{0.6cm}
-\setlength\marginbottom{0.6cm}
-
-\RequirePackage{fontspec}
-\setmainfont{Arial}
-\hypersetup{hidelinks}
-
-\definecolor{LeadershipBlue}{HTML}{003366}
-\definecolor{SoftBlue}{HTML}{E8EEF4}
-\definecolor{DarkSlate}{HTML}{2C3E50}
-
-\colorlet{highlightbarcolor}{SoftBlue}
-\colorlet{headerbarcolor}{LeadershipBlue}
-\colorlet{headerfontcolor}{white}
-\colorlet{accent}{LeadershipBlue}
-\colorlet{heading}{LeadershipBlue}
-\colorlet{emphasis}{DarkSlate}
-\colorlet{body}{DarkSlate}
-
+% !TEX TS-program = xelatex
+% Mark II: candidatura a Analista de requerimientos IT Jr., PersonalSoft.
+% Conocimientos de proyectos separados de la experiencia laboral.
+\documentclass[letterpaper,10pt]{article}
+\usepackage[letterpaper,margin=0.65in]{geometry}
+\usepackage{fontspec}
+\setmainfont{Carlito}
+\usepackage{xcolor,graphicx,tikz,enumitem,hyperref}
+\usepackage{fontawesome}
+\definecolor{navy}{HTML}{102744}
+\definecolor{accent}{HTML}{F06429}
+\definecolor{soft}{HTML}{F3F5F7}
+\definecolor{ink}{HTML}{283744}
+\hypersetup{hidelinks,pdftitle={Jaime Berrios - Analista de requerimientos IT Jr. - PersonalSoft},pdfauthor={Jaime Fernando Berrios Ortiz}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist[itemize]{leftmargin=12pt,itemsep=2pt,topsep=3pt,parsep=0pt}
+\newcommand{\cvsection}[2][]{\par\vspace{10pt}{\color{navy}\fontsize{11}{13}\selectfont\bfseries\ifx\relax#1\relax\else\textcolor{accent}{#1}\hspace{6pt}\fi\MakeUppercase{#2}}\par\nointerlineskip\vspace{3pt}{\color{accent}\hrule width 24pt height 0.5pt}\vspace{6pt}}
+\newcommand{\role}[2]{\par\noindent\begin{minipage}[t]{0.70\linewidth}\raggedright\bfseries\color{navy}#1\end{minipage}\hfill\begin{minipage}[t]{0.28\linewidth}\raggedleft\small\color{ink}#2\end{minipage}\par\vspace{3pt}}
+\newcommand{\skillgroup}[2]{{\bfseries\color{navy}#1}\par #2\par\vspace{8pt}\vfill}
 \begin{document}
-
-\name{Jaime Fernando Berrios Ortiz}
-\tagline{Perfil técnico en sistemas, soporte e infraestructura\\
-Administración de entornos Windows y Linux, redes y atención a usuarios}
-\photo[round]{assets/Jaime_Berrios.jpg}{\dimexpr\headerheight-\marginbottom}
-
-\makeheader
-
-\highlightbar{
-  \section{Contacto}
-
-  \email{jaime.berrios08@gmail.com}
-  \phone{(503) 6026-2769}
-  \location{San Miguel, El Salvador}
-  \github{JaimeBerrios}{https://github.com/JaimeBerrios}
-  \linkedin{jaimeberrios08}{https://www.linkedin.com/in/jaimeberrios08/}
-  \homepage{Behance: jaimeberrios}{https://www.behance.net/jaimeberrios}
-  \homepage{YouTube: @jaimeberrios08}{https://www.youtube.com/@jaimeberrios08/}
-
-  \section{Sistemas operativos}
-
-  \skill{Windows}{4}
-  \skill{Linux}{4}
-  \skill{Ubuntu / Fedora / CentOS}{3}
-  \skill{CLI, SSH y Samba}{4}
-
-  \section{Redes y soporte}
-
-  \simpleskill{Direccionamiento IP}
-  \simpleskill{Cableado estructurado}
-  \simpleskill{Redes inalámbricas}
-  \simpleskill{Soporte a equipos y periféricos}
-  \simpleskill{Sistemas POS}
-
-  \section{Desarrollo y datos}
-
-  \skill{HTML y CSS}{4}
-  \skill{JavaScript}{3}
-  \skill{Python}{3}
-  \skill{C\#}{3}
-  \skill{SQL Server / MySQL}{3}
-  \skill{Git y GitHub}{4}
-
-  \section{Competencias}
-
-  \simpleskill{Resolución de problemas}
-  \simpleskill{Trabajo en equipo}
-  \simpleskill{Orientación al servicio}
-  \simpleskill{Comunicación efectiva}
-  \simpleskill{Aprendizaje continuo}
+\color{ink}
+\begin{tikzpicture}[remember picture,overlay]
+\fill[navy] (current page.north west) rectangle ([yshift=-4.05cm]current page.north east);
+\fill[soft] ([xshift=0.42in,yshift=-4.35cm]current page.north west) rectangle ([xshift=6.95cm,yshift=0.5in]current page.south west);
+\end{tikzpicture}
+\begin{minipage}[c][2.30cm][c]{0.79\textwidth}
+{\color{white}\fontsize{22}{26}\selectfont\bfseries Jaime Fernando Berrios Ortiz\par}
+\vspace{6pt}
+{\color{white}\fontsize{10}{13}\selectfont Postulación: Analista de requerimientos IT Jr.\\PersonalSoft · Modalidad remota}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.17\textwidth}
+\includegraphics[width=2.30cm,height=2.30cm,keepaspectratio]{assets/Jaime_Berrios.jpg}
+\end{minipage}
+\par\vspace{0.45cm}
+\begin{minipage}[t][21.55cm][s]{5.15cm}
+\raggedright
+\cvsection[\faEnvelope]{Contacto}
+{\fontsize{10}{12}\selectfont
+\href{mailto:jaime.berrios08@gmail.com}{jaime.berrios08@gmail.com}\par
+\href{https://wa.me/50360262769}{+503 6026-2769}\par
+San Miguel, El Salvador\par
+\href{https://jaimeberrios.com}{jaimeberrios.com}\par
+\href{https://github.com/JaimeBerrios}{GitHub: JaimeBerrios}\par
+\href{https://www.linkedin.com/in/jaimeberrios08/}{LinkedIn: jaimeberrios08}\par}
+\vfill
+\cvsection{Conocimientos técnicos}
+{\fontsize{10}{12}\selectfont
+\skillgroup{Necesidades del negocio}{Identificación de requerimientos tecnológicos y atención de consultas.}
+\skillgroup{Procesos operativos}{Inventarios · Facturación\\Punto de venta (POS)\\Capacitación de usuarios.}
+\skillgroup{Bases de datos}{SQL básico\\MySQL · PostgreSQL\\Práctica en proyectos.}
+\skillgroup{Desarrollo}{Java básico\\Prácticas académicas.\\Python · C\#}
+\skillgroup{Aplicaciones e integración}{APIs REST · JSON\\Usuarios, roles y permisos.\\Práctica en proyectos.}
+\skillgroup{Control de versiones}{Git · GitHub\\Práctica en proyectos.}
 }
-
-\mainbar{
-  \section{Perfil profesional}
-
-  Estudiante avanzado de Ingeniería en Sistemas con experiencia en soporte,
-  operación tecnológica, redes e infraestructura. Trayectoria estable en
-  Grupo Lorena, con conocimiento de sus procesos, plataformas internas y
-  necesidades tecnológicas. Experiencia adicional en liderazgo de equipos,
-  análisis de incidencias y optimización de activos digitales.
-
-  \section[\faGears]{Experiencia laboral}
-
-  \job{Ago 2023 -- presente}
-      {Grupo Lorena, San Miguel}
-      {Coordinador de Marketing \& Trafficker Digital}
-      {Auditoría, despliegue y optimización de activos web con Google Tag
-       Manager y Google Analytics. Gestión de Meta Ads y Google Ads.
-       Diagnóstico de requerimientos tecnológicos e infraestructura interna.}
-
-  \job{Ago 2021 -- Jul 2023}
-      {Grupo Lorena, San Miguel}
-      {Gerente de Sucursal}
-      {Liderazgo de equipos, resolución de incidencias y soporte en inventarios
-       y sistemas de punto de venta. Capacitación de personal y mejora de
-       flujos de trabajo.}
-
-  \job{Sept 2020 -- Ago 2021}
-      {Grupo Lorena, San Miguel}
-      {Experto de Caja}
-      {Operación de sistemas de facturación, emisión de reportes
-       transaccionales y control de información de caja.}
-
-  \job{Ene 2020 -- Sept 2020}
-      {Grupo Lorena, San Miguel}
-      {Servicio de Atención al Cliente}
-      {Soporte de primera línea y resolución de requerimientos mediante
-       plataformas internas de servicio.}
-
-  \section[\faMortarBoard]{Formación académica}
-
-  \job{2022 -- presente}
-      {Universidad Dr. Andrés Bello}
-      {Ingeniería en Sistemas y Computación}
-      {}
-
-  \job{2019}
-      {UNIVO / USAID}
-      {Diseñador Web}
-      {}
-
-  \job{2015 -- 2017}
-      {INJECAR}
-      {Técnico Vocacional en Contaduría}
-      {}
-
-  \section{Herramientas}
-
-  \tag{Windows}
-  \tag{Linux}
-  \tag{SSH}
-  \tag{Samba}
-  \tag{Redes}
-  \tag{Git}
-  \tag{GitHub}
-  \tag{Google Analytics}
-  \tag{Google Tag Manager}
-}
-
-\makebody
-
+\cvsection{Competencias}
+{\fontsize{10}{13}\selectfont Comunicación efectiva\par Capacidad de análisis\par Orientación al usuario\par Trabajo en equipo\par Aprendizaje continuo}
+\end{minipage}\hfill
+\begin{minipage}[t][21.55cm][s]{11.9cm}
+\fontsize{11}{13.5}\selectfont
+\raggedright
+\cvsection{Perfil profesional}
+Estudiante avanzado de Ingeniería en Sistemas y Computación con experiencia en identificación de necesidades tecnológicas, atención a usuarios y coordinación de operaciones. Conozco procesos de inventario, facturación y punto de venta desde su uso en el negocio. Cuento con práctica en SQL, Java básico y Git. Busco aportar al levantamiento de requerimientos, análisis de procesos y validación funcional de soluciones en un rol junior.
+\vfill
+\cvsection[\faBriefcase]{Experiencia laboral}
+{\color{navy}\bfseries Grupo Lorena}\hfill{\small San Miguel}\par
+\role{Coordinador de Marketing \& Trafficker Digital}{Ago 2023 -- presente}
+\begin{itemize}
+\item Identificación de requerimientos tecnológicos y necesidades de las marcas del grupo.
+\item Auditoría técnica y optimización de plataformas digitales y activos web.
+\item Configuración de Google Analytics y Google Tag Manager para el seguimiento de resultados.
+\end{itemize}
+\vfill
+\role{Gerente de Sucursal}{Ago 2021 -- jul 2023}
+\begin{itemize}
+\item Coordinación de equipos y mejora de flujos de trabajo operativos en la sucursal.
+\item Atención de incidencias operativas relacionadas con inventarios y sistemas de punto de venta (POS).
+\item Capacitación del personal en herramientas y procedimientos de trabajo.
+\end{itemize}
+\vfill
+\role{Experto de Caja}{Sept 2020 -- ago 2021}
+Operación de sistemas de facturación, emisión de reportes y control de transacciones de caja.
+\vfill
+\role{Servicio de Atención al Cliente}{Ene 2020 -- sept 2020}
+Atención de consultas y requerimientos mediante las plataformas internas de servicio.
+\vfill
+\cvsection[\faGraduationCap]{Formación académica}
+\role{Ingeniería en Sistemas y Computación}{2022 -- presente}
+En curso · Universidad Dr. Andrés Bello · San Miguel.\par
+{\small Formación en desarrollo de software, bases de datos, sistemas y redes.}
+\vfill
+\role{Diseñador Web}{2019}
+UNIVO / USAID · Puentes para el Empleo.
+\end{minipage}
 \end{document}

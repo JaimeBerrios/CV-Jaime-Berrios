@@ -1,0 +1,154 @@
+\documentclass[10pt,letterpaper]{Mark_III_Plantilla}
+
+\geometry{
+  left=1cm,
+  right=8.6cm,
+  marginparwidth=6.6cm,
+  marginparsep=1.0cm,
+  top=0.7cm,
+  bottom=0.8cm
+}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[default]{lato}
+\usepackage[hidelinks]{hyperref}
+
+% Paleta corporativa sobria y ejecutiva para reclutadores
+\definecolor{ExecutiveNavy}{HTML}{1A365D}   % Títulos principales e identidad formal
+\definecolor{TealTech}{HTML}{0D9488}        % Acentos, iconos y métricas profesionales
+\definecolor{CharcoalDark}{HTML}{1F2937}    % Texto principal de alto contraste y legibilidad
+\definecolor{SlateMuted}{HTML}{4B5563}      % Texto descriptivo secundario
+
+\colorlet{heading}{ExecutiveNavy}
+\colorlet{accent}{TealTech}
+\colorlet{emphasis}{CharcoalDark}
+\colorlet{body}{SlateMuted}
+
+\renewcommand{\itemmarker}{{\small\textbullet}}
+\renewcommand{\ratingmarker}{\faCircle}
+
+% Encabezados estilizados y con proporción armónica
+\renewcommand{\cvsection}[2][]{%
+  \bigskip%
+  \ifstrequal{#1}{}{}{\marginpar{\vspace*{\dimexpr1pt-\baselineskip}\raggedright\input{#1}}}%
+  {\color{heading}\large\bfseries\MakeUppercase{#2}}\\[-1ex]%
+  {\color{heading}\rule{\linewidth}{1.5pt}\par}\medskip
+}
+
+% Espaciado compacto entre eventos
+\renewcommand{\divider}{\vspace{0.4ex}\textcolor{body!30}{\hdashrule{\linewidth}{0.4pt}{0.5ex}}\vspace{0.4ex}}
+
+\long\def\markiiisidebar{%
+\cvsection{Formación}
+
+\cvevent{Ingeniería en Sistemas y Computación}
+{Universidad Dr. Andrés Bello}{2023 -- Presente}{San Miguel}
+
+\cvevent{Técnico en Instalación y Reparación de PC}
+{Formación Técnica Especializada}{2025}{}
+
+\cvevent{Bachiller Técnico Administrativo Contable}
+{Educación Media}{2020 -- 2022}{}
+
+\cvsection{Competencias técnicas}
+
+\cvskill{Soporte a hardware y PC}{4}
+\cvskill{Instalación de software}{4}
+\cvskill{Mantenimiento de PC}{4}
+\cvskill{Microsoft Excel y Word}{4}
+\cvskill{Diseño digital y Canva}{3}
+
+\cvsection{Habilidades clave}
+
+\cvtag{Soporte a usuarios}
+\cvtag{Resolución de incidencias}
+\cvtag{Control administrativo}
+\cvtag{Trabajo colaborativo}
+\cvtag{Gestión del tiempo}
+\cvtag{Aprendizaje continuo}
+
+\cvsection{Referencias}
+
+\textcolor{emphasis}{\textbf{Luis Alonso Villalobos García}}\par
+\smallskip
+\phone{7457-3553}
+\medskip
+
+\textcolor{emphasis}{\textbf{José Noel Jurado Zelaya}}\par
+\smallskip
+\phone{7901-9542}
+}
+
+\begin{document}
+
+\name{Genesis Abigail Saravia Carpio}
+\tagline{Ingeniería en Sistemas \textbar\ Soporte Técnico y Gestión Administrativa}
+\photo{2.6cm}{assets/Genesis_Saravia.jpg}
+
+\personalinfo{%
+  \email{\href{mailto:genesis.saravia012@gmail.com}{genesis.saravia012@gmail.com}}
+  \phone{\href{https://wa.me/50373798384}{(503) 7379-8384}}
+  \location{Moncagua, San Miguel}
+  \homepage{Disponibilidad inmediata}
+}
+
+\begin{fullwidth}
+\makecvheader
+
+\cvsection{Perfil profesional}
+
+Estudiante avanzada de Ingeniería en Sistemas y Computación con certificación técnica en
+instalación y mantenimiento de equipos de cómputo y formación administrativo-contable.
+Capacitada para diagnosticar fallas de hardware, configurar sistemas operativos, brindar
+asistencia técnica ágil a usuarios y gestionar procesos de oficina con herramientas ofimáticas.
+Orientada al servicio, metódica y con alta capacidad de aprendizaje para integrarse a equipos
+de soporte TI, operaciones o administración.
+\end{fullwidth}
+
+\AtBeginEnvironment{itemize}{\small}
+
+\marginpar{\vspace*{\dimexpr1pt-\baselineskip}\raggedright\markiiisidebar}
+
+\cvsection{Experiencia práctica y proyectos}
+
+\cvevent{Soporte Técnico, Hardware y Mantenimiento}
+{Área Tecnológica y Prácticas de Taller}{2023 -- Presente}{}
+\begin{itemize}
+  \item Diagnóstico preventivo y correctivo de componentes internos de cómputo y periféricos.
+  \item Instalación, actualización y configuración de sistemas operativos Windows y software.
+  \item Ensamblaje, optimización de rendimiento y aplicación de protocolos de seguridad física de equipos.
+  \item Asistencia técnica directa a usuarios con enfoque en resolución oportuna de incidencias.
+\end{itemize}
+\divider
+
+\cvevent{Gestión Ofimática y Procesos Administrativos}
+{Área Administrativa y Contable}{2022 -- Presente}{}
+\begin{itemize}
+  \item Redacción estructurada de informes ejecutivos, manuales y correspondencia formal en Word.
+  \item Procesamiento de datos, control de inventarios y reportería operativa mediante hojas de cálculo en Excel.
+  \item Creación de presentaciones ejecutivas en PowerPoint y material gráfico de apoyo en Canva.
+  \item Organización de archivos físicos y digitales, y verificación de registros contables y de control.
+\end{itemize}
+
+\cvsection{Fortalezas de valor para la empresa}
+
+\cvachievement{\faWrench}{Soporte y continuidad operativa}
+{Capacidad técnica para ensamblar, diagnosticar fallas de hardware y asegurar el óptimo funcionamiento de los equipos de trabajo.}
+
+\divider
+
+\cvachievement{\faUsers}{Atención y soporte al usuario}
+{Comunicación clara, calidez y actitud empática para guiar a usuarios y resolver requerimientos de soporte con agilidad.}
+
+\divider
+
+\cvachievement{\faTasks}{Rigor administrativo y orden}
+{Manejo metódico y confidencial de información, reportes contables y documentación con estricto apego a plazos.}
+
+\divider
+
+\cvachievement{\faCheckCircle}{Compromiso y rápida adaptación}
+{Disposición para incorporar nuevas tecnologías y estándares de la empresa, colaborando activamente en equipo.}
+
+\end{document}
